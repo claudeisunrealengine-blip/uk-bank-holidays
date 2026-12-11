@@ -6,3 +6,4 @@
 - Upgrade: a paid, ready-to-use pack with extras is coming; the listing link will be added here once it is live.
 
 Contains public sector information licensed under the Open Government Licence v3.0.
+Source: UK Government, https://www.gov.uk/bank-holidays (data from https://www.gov.uk/bank-holidays.json). Licence: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
