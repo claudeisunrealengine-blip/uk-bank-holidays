@@ -2,7 +2,7 @@
 
 - Rows: 253. Snapshot date: 2026-12-11. Source: https://www.gov.uk/bank-holidays.json
 - Columns: date (ISO), year, weekday, nation, holiday, substitute (yes/no), notes.
-- Files: bank-holidays.csv (full pack), LICENCE-OGL.md (licence and attribution).
-- The free sample (bank-holidays-sample.csv) holds the first 20 rows.
+- Files: bank-holidays.csv (full pack), bank-holidays-sample.csv (first 19 rows, 2021), LICENCE-OGL.md (licence and attribution).
+- Upgrade: a paid, ready-to-use pack with extras is coming; the listing link will be added here once it is live.
 
 Contains public sector information licensed under the Open Government Licence v3.0.
